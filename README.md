@@ -1,56 +1,104 @@
-# Welcome to your Expo app 👋
+# Macro Zone
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple, fast mobile calorie tracker. Log what you eat, watch your daily total, and stay on top of your nutrition goals.
 
-## Get started
+## Features
 
-1. Install dependencies
+- Log meals and snacks with calorie counts in seconds
+- Set a daily calorie goal and see your progress at a glance
+- Organize entries by meal (breakfast, lunch, dinner, snacks)
+- Browse your history day by day
+- Edit or delete entries anytime
+- Data saved on your device, so it works offline
 
-   ```bash
-   npm install
-   ```
+## Tech Stack
 
-2. Start the app
+- **Framework:** React Native with Expo
+- **Language:** TypeScript
+- **Navigation:** Expo Router (file-based routing)
+- **State management:** React Context API
+- **Storage:** AsyncStorage
 
-   ```bash
-   npx expo start
-   ```
+## Getting Started
 
-In the output, you'll find options to open the app in a
+### Prerequisites
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Node.js 18 or later
+- npm or yarn
+- Expo Go app on your phone, or an Android/iOS emulator
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Installation
 
-## Get a fresh project
-
-When you're ready, run:
+1. Clone the repo
 
 ```bash
-npm run reset-project
+git clone https://github.com/Promisestay/macro-zone.git
+cd macro-zone
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. Install dependencies
 
-### Other setup steps
+```bash
+npm install
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+3. Start the development server
 
-## Learn more
+```bash
+npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+4. Run the app
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- Scan the QR code with Expo Go (Android) or the Camera app (iOS)
+- Or press `a` for an Android emulator, `i` for an iOS simulator
 
-## Join the community
+## Project Structure
 
-Join our community of developers creating universal apps.
+```
+.
+├── app/            screens and routes (Expo Router)
+├── components/     reusable UI components
+├── context/        Context API providers and state
+├── hooks/          custom hooks
+├── types/          TypeScript types and interfaces
+├── utils/          helper functions
+├── constants/      colors, theme, config
+├── assets/         images and fonts
+└── README.md
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Usage
+
+1. Open the app and set your daily calorie goal
+2. Tap **Add** to log a meal with its name and calories
+3. Check the home screen to see how much you have left for the day
+4. Open **History** to review past days
+
+## Roadmap
+
+- [ ] Macro tracking (protein, carbs, fats)
+- [ ] Food database search
+- [ ] Barcode scanning
+- [ ] Weekly and monthly progress charts
+- [ ] Cloud sync and user accounts
+- [ ] Meal reminders
+
+## Contributing
+
+Contributions are welcome.
+
+1. Fork the project
+2. Create a feature branch (`git checkout -b feature/your-feature`)
+3. Commit your changes (`git commit -m "Add your feature"`)
+4. Push to the branch (`git push origin feature/your-feature`)
+5. Open a pull request
+
+## License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+## Author
+
+**Promise**
+GitHub: [@Promisestay](https://github.com/Promisestay)
